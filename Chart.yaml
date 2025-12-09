@@ -1,5 +1,5 @@
 apiVersion: v2 ## This is Helm api version
 name: nginx   ## Chart name
-version: 1.0.0    ## The version of the chart
-description: nginx helm chart
-appVersion: latest   ### This is application version
+version: 1.0.1   ## The version of the chart
+description: upgrading to helm chart
+appVersion: 1.29.3-trixie   ### This is application version
